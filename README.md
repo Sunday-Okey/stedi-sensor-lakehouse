@@ -195,4 +195,4 @@ This isn't a "load a CSV, run a query" exercise. It models the two things that s
 
 Built as part of the Udacity Data Engineering with AWS Nanodegree, extended with real data quality problem-solving beyond the base rubric.
 
-**Author:** Sunday Okechukwu · [sunnybest4500@gmail.com](mailto:sunnybest4500@gmail.com)
+**Author:** Sunday Okechukwu 
